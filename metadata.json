@@ -1,0 +1,6 @@
+{
+  "name": "Calisthenics OS",
+  "description": "Adaptive offline-first personal calisthenics training system with program versioning, live workout tracking, analytics, skill progression, recovery check-ins, and Arabic RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

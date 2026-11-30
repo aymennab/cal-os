@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calisthenics OS</string>
+    <string name="notification_channel_name">Training Reminders</string>
+    <string name="notification_channel_description">Scheduled calisthenics workout and rest reminders</string>
+</resources>
