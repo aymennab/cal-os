@@ -34,6 +34,19 @@ jobs:
         run: |
           sdkmanager --install "platforms;android-36.1" "build-tools;36.0.0" "platform-tools"
 
+      - name: Create Debug Keystore
+        run: |
+          keytool -genkeypair \
+            -v \
+            -keystore debug.keystore \
+            -storepass android \
+            -alias androiddebugkey \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "C=US, O=Android, CN=Android Debug"
+
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
